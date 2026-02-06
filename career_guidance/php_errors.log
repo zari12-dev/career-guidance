@@ -1,0 +1,270 @@
+[29-Nov-2025 07:27:10 Europe/Berlin] PHP Warning:  include(admin_navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 110
+[29-Nov-2025 07:27:10 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 110
+[29-Nov-2025 07:27:10 Europe/Berlin] PHP Warning:  include(admin_sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 114
+[29-Nov-2025 07:27:10 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 114
+[29-Nov-2025 07:27:33 Europe/Berlin] PHP Warning:  include(admin_navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 110
+[29-Nov-2025 07:27:33 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 110
+[29-Nov-2025 07:27:33 Europe/Berlin] PHP Warning:  include(admin_sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 114
+[29-Nov-2025 07:27:33 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 114
+[29-Nov-2025 07:27:37 Europe/Berlin] PHP Warning:  include(admin_navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 110
+[29-Nov-2025 07:27:37 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 110
+[29-Nov-2025 07:27:37 Europe/Berlin] PHP Warning:  include(admin_sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 114
+[29-Nov-2025 07:27:37 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 114
+[29-Nov-2025 07:29:24 Europe/Berlin] PHP Warning:  include(admin_navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 110
+[29-Nov-2025 07:29:24 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 110
+[29-Nov-2025 07:29:24 Europe/Berlin] PHP Warning:  include(admin_sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 114
+[29-Nov-2025 07:29:24 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 114
+[29-Nov-2025 07:30:12 Europe/Berlin] PHP Warning:  include(admin_navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\reports.php on line 85
+[29-Nov-2025 07:30:12 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\reports.php on line 85
+[29-Nov-2025 07:30:12 Europe/Berlin] PHP Warning:  include(admin_sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\reports.php on line 89
+[29-Nov-2025 07:30:12 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\reports.php on line 89
+[29-Nov-2025 07:31:53 Europe/Berlin] PHP Warning:  include(admin_navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\reports.php on line 85
+[29-Nov-2025 07:31:53 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\reports.php on line 85
+[29-Nov-2025 07:31:53 Europe/Berlin] PHP Warning:  include(admin_sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\reports.php on line 89
+[29-Nov-2025 07:31:53 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\reports.php on line 89
+[29-Nov-2025 07:31:57 Europe/Berlin] PHP Warning:  include(admin_navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\settings.php on line 69
+[29-Nov-2025 07:31:57 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\settings.php on line 69
+[29-Nov-2025 07:31:57 Europe/Berlin] PHP Warning:  include(admin_sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\settings.php on line 73
+[29-Nov-2025 07:31:57 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\settings.php on line 73
+[29-Nov-2025 07:32:17 Europe/Berlin] PHP Warning:  include(admin_navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\settings.php on line 69
+[29-Nov-2025 07:32:17 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\settings.php on line 69
+[29-Nov-2025 07:32:17 Europe/Berlin] PHP Warning:  include(admin_sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\settings.php on line 73
+[29-Nov-2025 07:32:17 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\settings.php on line 73
+[29-Nov-2025 07:32:34 Europe/Berlin] PHP Warning:  include(admin_navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\settings.php on line 69
+[29-Nov-2025 07:32:34 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\settings.php on line 69
+[29-Nov-2025 07:32:34 Europe/Berlin] PHP Warning:  include(admin_sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\settings.php on line 73
+[29-Nov-2025 07:32:34 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\settings.php on line 73
+[29-Nov-2025 07:35:34 Europe/Berlin] PHP Warning:  include(admin_navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\settings.php on line 69
+[29-Nov-2025 07:35:34 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\settings.php on line 69
+[29-Nov-2025 07:35:34 Europe/Berlin] PHP Warning:  include(admin_sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\settings.php on line 73
+[29-Nov-2025 07:35:34 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\settings.php on line 73
+[29-Nov-2025 07:35:35 Europe/Berlin] PHP Warning:  include(admin_navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\settings.php on line 69
+[29-Nov-2025 07:35:35 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\settings.php on line 69
+[29-Nov-2025 07:35:35 Europe/Berlin] PHP Warning:  include(admin_sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\settings.php on line 73
+[29-Nov-2025 07:35:35 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\settings.php on line 73
+[29-Nov-2025 07:41:34 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'category' in 'order clause' in C:\xampp\htdocs\career_guidance\manage_careers.php:48
+Stack trace:
+#0 C:\xampp\htdocs\career_guidance\manage_careers.php(48): mysqli->query('SELECT * FROM c...')
+#1 {main}
+  thrown in C:\xampp\htdocs\career_guidance\manage_careers.php on line 48
+[29-Nov-2025 07:41:36 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'category' in 'order clause' in C:\xampp\htdocs\career_guidance\manage_careers.php:48
+Stack trace:
+#0 C:\xampp\htdocs\career_guidance\manage_careers.php(48): mysqli->query('SELECT * FROM c...')
+#1 {main}
+  thrown in C:\xampp\htdocs\career_guidance\manage_careers.php on line 48
+[29-Nov-2025 07:42:54 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'category' in 'order clause' in C:\xampp\htdocs\career_guidance\manage_careers.php:48
+Stack trace:
+#0 C:\xampp\htdocs\career_guidance\manage_careers.php(48): mysqli->query('SELECT * FROM c...')
+#1 {main}
+  thrown in C:\xampp\htdocs\career_guidance\manage_careers.php on line 48
+[29-Nov-2025 07:43:05 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'category' in 'order clause' in C:\xampp\htdocs\career_guidance\manage_careers.php:48
+Stack trace:
+#0 C:\xampp\htdocs\career_guidance\manage_careers.php(48): mysqli->query('SELECT * FROM c...')
+#1 {main}
+  thrown in C:\xampp\htdocs\career_guidance\manage_careers.php on line 48
+[29-Nov-2025 07:43:36 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'category' in 'order clause' in C:\xampp\htdocs\career_guidance\manage_careers.php:48
+Stack trace:
+#0 C:\xampp\htdocs\career_guidance\manage_careers.php(48): mysqli->query('SELECT * FROM c...')
+#1 {main}
+  thrown in C:\xampp\htdocs\career_guidance\manage_careers.php on line 48
+[29-Nov-2025 07:43:36 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'category' in 'order clause' in C:\xampp\htdocs\career_guidance\manage_careers.php:48
+Stack trace:
+#0 C:\xampp\htdocs\career_guidance\manage_careers.php(48): mysqli->query('SELECT * FROM c...')
+#1 {main}
+  thrown in C:\xampp\htdocs\career_guidance\manage_careers.php on line 48
+[29-Nov-2025 07:43:37 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'category' in 'order clause' in C:\xampp\htdocs\career_guidance\manage_careers.php:48
+Stack trace:
+#0 C:\xampp\htdocs\career_guidance\manage_careers.php(48): mysqli->query('SELECT * FROM c...')
+#1 {main}
+  thrown in C:\xampp\htdocs\career_guidance\manage_careers.php on line 48
+[29-Nov-2025 07:44:32 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'category' in 'order clause' in C:\xampp\htdocs\career_guidance\manage_careers.php:51
+Stack trace:
+#0 C:\xampp\htdocs\career_guidance\manage_careers.php(51): mysqli->query('SELECT * FROM c...')
+#1 {main}
+  thrown in C:\xampp\htdocs\career_guidance\manage_careers.php on line 51
+[29-Nov-2025 07:44:32 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'category' in 'order clause' in C:\xampp\htdocs\career_guidance\manage_careers.php:51
+Stack trace:
+#0 C:\xampp\htdocs\career_guidance\manage_careers.php(51): mysqli->query('SELECT * FROM c...')
+#1 {main}
+  thrown in C:\xampp\htdocs\career_guidance\manage_careers.php on line 51
+[29-Nov-2025 07:44:32 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'category' in 'order clause' in C:\xampp\htdocs\career_guidance\manage_careers.php:51
+Stack trace:
+#0 C:\xampp\htdocs\career_guidance\manage_careers.php(51): mysqli->query('SELECT * FROM c...')
+#1 {main}
+  thrown in C:\xampp\htdocs\career_guidance\manage_careers.php on line 51
+[29-Nov-2025 07:44:33 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'category' in 'order clause' in C:\xampp\htdocs\career_guidance\manage_careers.php:51
+Stack trace:
+#0 C:\xampp\htdocs\career_guidance\manage_careers.php(51): mysqli->query('SELECT * FROM c...')
+#1 {main}
+  thrown in C:\xampp\htdocs\career_guidance\manage_careers.php on line 51
+[29-Nov-2025 07:44:33 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'category' in 'order clause' in C:\xampp\htdocs\career_guidance\manage_careers.php:51
+Stack trace:
+#0 C:\xampp\htdocs\career_guidance\manage_careers.php(51): mysqli->query('SELECT * FROM c...')
+#1 {main}
+  thrown in C:\xampp\htdocs\career_guidance\manage_careers.php on line 51
+[29-Nov-2025 07:44:33 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'category' in 'order clause' in C:\xampp\htdocs\career_guidance\manage_careers.php:51
+Stack trace:
+#0 C:\xampp\htdocs\career_guidance\manage_careers.php(51): mysqli->query('SELECT * FROM c...')
+#1 {main}
+  thrown in C:\xampp\htdocs\career_guidance\manage_careers.php on line 51
+[29-Nov-2025 07:44:33 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'category' in 'order clause' in C:\xampp\htdocs\career_guidance\manage_careers.php:51
+Stack trace:
+#0 C:\xampp\htdocs\career_guidance\manage_careers.php(51): mysqli->query('SELECT * FROM c...')
+#1 {main}
+  thrown in C:\xampp\htdocs\career_guidance\manage_careers.php on line 51
+[29-Nov-2025 07:44:45 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'category' in 'order clause' in C:\xampp\htdocs\career_guidance\manage_careers.php:51
+Stack trace:
+#0 C:\xampp\htdocs\career_guidance\manage_careers.php(51): mysqli->query('SELECT * FROM c...')
+#1 {main}
+  thrown in C:\xampp\htdocs\career_guidance\manage_careers.php on line 51
+[29-Nov-2025 07:44:47 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'category' in 'order clause' in C:\xampp\htdocs\career_guidance\manage_careers.php:51
+Stack trace:
+#0 C:\xampp\htdocs\career_guidance\manage_careers.php(51): mysqli->query('SELECT * FROM c...')
+#1 {main}
+  thrown in C:\xampp\htdocs\career_guidance\manage_careers.php on line 51
+[29-Nov-2025 07:49:25 Europe/Berlin] PHP Warning:  include(admin_navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 110
+[29-Nov-2025 07:49:25 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 110
+[29-Nov-2025 07:49:25 Europe/Berlin] PHP Warning:  include(admin_sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 114
+[29-Nov-2025 07:49:25 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 114
+[29-Nov-2025 07:52:57 Europe/Berlin] PHP Warning:  include(admin_navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 115
+[29-Nov-2025 07:52:57 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 115
+[29-Nov-2025 07:52:57 Europe/Berlin] PHP Warning:  include(admin_sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 119
+[29-Nov-2025 07:52:57 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 119
+[29-Nov-2025 07:54:46 Europe/Berlin] PHP Warning:  include(admin_navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 115
+[29-Nov-2025 07:54:46 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 115
+[29-Nov-2025 07:54:46 Europe/Berlin] PHP Warning:  include(admin_sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 119
+[29-Nov-2025 07:54:46 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 119
+[29-Nov-2025 07:54:47 Europe/Berlin] PHP Warning:  include(admin_navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 115
+[29-Nov-2025 07:54:47 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 115
+[29-Nov-2025 07:54:47 Europe/Berlin] PHP Warning:  include(admin_sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 119
+[29-Nov-2025 07:54:47 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 119
+[29-Nov-2025 07:54:47 Europe/Berlin] PHP Warning:  include(admin_navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 115
+[29-Nov-2025 07:54:47 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 115
+[29-Nov-2025 07:54:47 Europe/Berlin] PHP Warning:  include(admin_sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 119
+[29-Nov-2025 07:54:47 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 119
+[29-Nov-2025 07:55:05 Europe/Berlin] PHP Warning:  include(admin_navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 115
+[29-Nov-2025 07:55:05 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 115
+[29-Nov-2025 07:55:05 Europe/Berlin] PHP Warning:  include(admin_sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 119
+[29-Nov-2025 07:55:05 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 119
+[29-Nov-2025 07:55:51 Europe/Berlin] PHP Warning:  include(admin_navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 115
+[29-Nov-2025 07:55:51 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 115
+[29-Nov-2025 07:55:51 Europe/Berlin] PHP Warning:  include(admin_sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 119
+[29-Nov-2025 07:55:51 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 119
+[29-Nov-2025 08:02:14 Europe/Berlin] PHP Warning:  include(admin_navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 115
+[29-Nov-2025 08:02:14 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 115
+[29-Nov-2025 08:02:14 Europe/Berlin] PHP Warning:  include(admin_sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 119
+[29-Nov-2025 08:02:14 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 119
+[29-Nov-2025 08:02:27 Europe/Berlin] PHP Warning:  include(admin_navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 115
+[29-Nov-2025 08:02:27 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 115
+[29-Nov-2025 08:02:27 Europe/Berlin] PHP Warning:  include(admin_sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 119
+[29-Nov-2025 08:02:27 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 119
+[29-Nov-2025 08:02:28 Europe/Berlin] PHP Warning:  include(admin_navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 115
+[29-Nov-2025 08:02:28 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 115
+[29-Nov-2025 08:02:28 Europe/Berlin] PHP Warning:  include(admin_sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 119
+[29-Nov-2025 08:02:28 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 119
+[29-Nov-2025 08:03:29 Europe/Berlin] PHP Warning:  include(admin_navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 114
+[29-Nov-2025 08:03:29 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 114
+[29-Nov-2025 08:03:29 Europe/Berlin] PHP Warning:  include(admin_sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 118
+[29-Nov-2025 08:03:29 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 118
+[29-Nov-2025 08:03:30 Europe/Berlin] PHP Warning:  include(admin_navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 114
+[29-Nov-2025 08:03:30 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 114
+[29-Nov-2025 08:03:30 Europe/Berlin] PHP Warning:  include(admin_sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 118
+[29-Nov-2025 08:03:30 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 118
+[29-Nov-2025 08:03:30 Europe/Berlin] PHP Warning:  include(admin_navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 114
+[29-Nov-2025 08:03:30 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 114
+[29-Nov-2025 08:03:30 Europe/Berlin] PHP Warning:  include(admin_sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 118
+[29-Nov-2025 08:03:30 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 118
+[29-Nov-2025 08:03:31 Europe/Berlin] PHP Warning:  include(admin_navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 114
+[29-Nov-2025 08:03:31 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 114
+[29-Nov-2025 08:03:31 Europe/Berlin] PHP Warning:  include(admin_sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 118
+[29-Nov-2025 08:03:31 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 118
+[29-Nov-2025 08:03:31 Europe/Berlin] PHP Warning:  include(admin_navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 114
+[29-Nov-2025 08:03:31 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 114
+[29-Nov-2025 08:03:31 Europe/Berlin] PHP Warning:  include(admin_sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 118
+[29-Nov-2025 08:03:31 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 118
+[29-Nov-2025 08:03:31 Europe/Berlin] PHP Warning:  include(admin_navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 114
+[29-Nov-2025 08:03:31 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 114
+[29-Nov-2025 08:03:31 Europe/Berlin] PHP Warning:  include(admin_sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 118
+[29-Nov-2025 08:03:31 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 118
+[29-Nov-2025 08:03:58 Europe/Berlin] PHP Warning:  include(admin_navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 114
+[29-Nov-2025 08:03:58 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 114
+[29-Nov-2025 08:03:58 Europe/Berlin] PHP Warning:  include(admin_sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 118
+[29-Nov-2025 08:03:58 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 118
+[29-Nov-2025 08:03:59 Europe/Berlin] PHP Warning:  include(admin_navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 114
+[29-Nov-2025 08:03:59 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 114
+[29-Nov-2025 08:03:59 Europe/Berlin] PHP Warning:  include(admin_sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 118
+[29-Nov-2025 08:03:59 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 118
+[29-Nov-2025 08:04:55 Europe/Berlin] PHP Warning:  include(admin_navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 111
+[29-Nov-2025 08:04:55 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 111
+[29-Nov-2025 08:04:55 Europe/Berlin] PHP Warning:  include(admin_sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 115
+[29-Nov-2025 08:04:55 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 115
+[29-Nov-2025 08:05:01 Europe/Berlin] PHP Warning:  include(admin_navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 113
+[29-Nov-2025 08:05:01 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 113
+[29-Nov-2025 08:05:01 Europe/Berlin] PHP Warning:  include(admin_sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 117
+[29-Nov-2025 08:05:01 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 117
+[29-Nov-2025 08:12:59 Europe/Berlin] PHP Warning:  include(admin_navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 111
+[29-Nov-2025 08:12:59 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 111
+[29-Nov-2025 08:12:59 Europe/Berlin] PHP Warning:  include(admin_sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 115
+[29-Nov-2025 08:12:59 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 115
+[29-Nov-2025 08:13:14 Europe/Berlin] PHP Warning:  include(admin_navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 111
+[29-Nov-2025 08:13:14 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 111
+[29-Nov-2025 08:13:14 Europe/Berlin] PHP Warning:  include(admin_sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 115
+[29-Nov-2025 08:13:14 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 115
+[29-Nov-2025 09:40:33 Europe/Berlin] PHP Warning:  include(admin_navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 111
+[29-Nov-2025 09:40:33 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 111
+[29-Nov-2025 09:40:33 Europe/Berlin] PHP Warning:  include(admin_sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\manage_users.php on line 115
+[29-Nov-2025 09:40:33 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\manage_users.php on line 115
+[29-Nov-2025 09:40:46 Europe/Berlin] PHP Warning:  include(admin_navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\reports.php on line 85
+[29-Nov-2025 09:40:46 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\reports.php on line 85
+[29-Nov-2025 09:40:46 Europe/Berlin] PHP Warning:  include(admin_sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\career_guidance\reports.php on line 89
+[29-Nov-2025 09:40:46 Europe/Berlin] PHP Warning:  include(): Failed opening 'admin_sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\career_guidance\reports.php on line 89
+[29-Nov-2025 09:57:50 Europe/Berlin] PHP Warning:  Undefined array key "academic" in C:\xampp\htdocs\career_guidance\student.php on line 8
+[29-Nov-2025 10:26:49 Europe/Berlin] PHP Warning:  Undefined array key "academic" in C:\xampp\htdocs\career_guidance\student.php on line 8
+[29-Nov-2025 10:27:07 Europe/Berlin] PHP Warning:  Undefined array key "academic" in C:\xampp\htdocs\career_guidance\student.php on line 8
+[29-Nov-2025 10:31:34 Europe/Berlin] PHP Warning:  file_get_contents(): php_network_getaddresses: getaddrinfo for api.indeed.com failed: No such host is known.  in C:\xampp\htdocs\career_guidance\job_search.php on line 49
+[29-Nov-2025 10:31:34 Europe/Berlin] PHP Warning:  file_get_contents(http://api.indeed.com/ads/apisearch?publisher=YOUR_INDEED_PUBLISHER_ID&amp;q=Web+Apps%2C+Mobile+Apps&amp;l=karachi&amp;co=pk&amp;format=json&amp;v=2): Failed to open stream: php_network_getaddresses: getaddrinfo for api.indeed.com failed: No such host is known.  in C:\xampp\htdocs\career_guidance\job_search.php on line 49
+[29-Nov-2025 10:31:37 Europe/Berlin] PHP Warning:  file_get_contents(https://linkedin-jobs-search.p.rapidapi.com/): Failed to open stream: HTTP request failed! HTTP/1.1 403 Forbidden
+ in C:\xampp\htdocs\career_guidance\job_search.php on line 98
+[29-Nov-2025 10:31:40 Europe/Berlin] PHP Warning:  file_get_contents(http://api.glassdoor.com/api/api.htm?t.p=YOUR_GLASSDOOR_PARTNER_ID&amp;t.k=YOUR_GLASSDOOR_API_KEY&amp;userip=0.0.0.0&amp;useragent=&amp;format=json&amp;v=1&amp;action=jobs&amp;q=Web+Apps%2C+Mobile+Apps): Failed to open stream: HTTP request failed! HTTP/1.1 410 Gone
+ in C:\xampp\htdocs\career_guidance\job_search.php on line 130
+[29-Nov-2025 11:09:04 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getRealJobListings() in C:\xampp\htdocs\career_guidance\job_search_results.php:11
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\career_guidance\job_search_results.php on line 11
+[29-Nov-2025 11:09:05 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getRealJobListings() in C:\xampp\htdocs\career_guidance\job_search_results.php:11
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\career_guidance\job_search_results.php on line 11
+[29-Nov-2025 11:09:51 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getRealJobListings() in C:\xampp\htdocs\career_guidance\job_search_results.php:11
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\career_guidance\job_search_results.php on line 11
+[29-Nov-2025 11:11:17 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getRealJobListings() in C:\xampp\htdocs\career_guidance\job_search_results.php:11
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\career_guidance\job_search_results.php on line 11
+[29-Nov-2025 11:11:17 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getRealJobListings() in C:\xampp\htdocs\career_guidance\job_search_results.php:11
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\career_guidance\job_search_results.php on line 11
+[29-Nov-2025 11:11:18 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getRealJobListings() in C:\xampp\htdocs\career_guidance\job_search_results.php:11
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\career_guidance\job_search_results.php on line 11
+[29-Nov-2025 11:11:18 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function getRealJobListings() in C:\xampp\htdocs\career_guidance\job_search_results.php:11
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\career_guidance\job_search_results.php on line 11
+[30-Nov-2025 06:51:10 Europe/Berlin] Job search error: HTTP error: 404
+[30-Nov-2025 06:55:20 Europe/Berlin] Job search error: HTTP error: 404
+[30-Nov-2025 08:58:22 Europe/Berlin] Job search error: HTTP error: 404
+[30-Nov-2025 09:10:44 Europe/Berlin] Error fetching user data: Unknown column 's.skill_category' in 'field list'
+[30-Nov-2025 09:12:54 Europe/Berlin] Error fetching user data: Unknown column 's.skill_category' in 'field list'
+[30-Nov-2025 09:17:09 Europe/Berlin] Error fetching user data: Unknown column 's.skill_category' in 'field list'
+[03-Dec-2025 11:40:13 Europe/Berlin] Database Error: Access denied for user 'root'@'localhost' (using password: YES)
+[03-Dec-2025 11:40:16 Europe/Berlin] Database Error: Access denied for user 'root'@'localhost' (using password: YES)
+[03-Dec-2025 11:40:31 Europe/Berlin] Database Error: Access denied for user 'root'@'localhost' (using password: YES)
+[03-Dec-2025 11:40:33 Europe/Berlin] Database Error: Access denied for user 'root'@'localhost' (using password: YES)
+[03-Dec-2025 11:40:34 Europe/Berlin] Database Error: Access denied for user 'root'@'localhost' (using password: YES)
+[03-Dec-2025 11:40:39 Europe/Berlin] Database Error: Access denied for user 'root'@'localhost' (using password: YES)
+[03-Dec-2025 11:40:47 Europe/Berlin] Database Error: Access denied for user 'root'@'localhost' (using password: YES)
